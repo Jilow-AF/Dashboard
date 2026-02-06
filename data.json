@@ -1,0 +1,5 @@
+{
+  "data_source": "https://cdn.freecodecamp.org/testable-projects-fcc/data/tree_map/kickstarter-funding-data.json",
+  "description": "Données Kickstarter pour une visualisation Treemap",
+  "format": "json"
+}

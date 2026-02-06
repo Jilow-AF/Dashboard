@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard interactif</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script defer src="Script/dashboard.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Dashboard</h1>
+    </header>
+    <div id="dashboard">
+        <div id="filters">
+            <!-- Filtres interactifs -->
+            <label for="category">Choisir une catégorie :</label>
+            <select id="category">
+                <!-- <option value="all">Toutes</option> -->
+            </select>
+        </div>
+        <div id="charts">
+            <div id="chart1" class="chart"></div>
+            <div id="chart2" class="chart"></div>
+            <div id="chart3" class="chart"></div>
+        </div>
+    </div>
+    <footer>
+        <p>Créé avec D3.js</p>
+    </footer>
+</body>
+
+</html>
